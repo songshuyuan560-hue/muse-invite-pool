@@ -4,4 +4,4 @@
 
 | Invite code | Remaining uses |
 | --- | ---: |
-| NM5FXK | 3 |
+| NM5FXK | 2 |
