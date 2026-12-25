@@ -1,2 +1,7 @@
 # muse-invite-pool
-muse-invite-pool
+
+## Available invites
+
+| Invite code | Remaining uses |
+| --- | ---: |
+| NM5FXK | 3 |
